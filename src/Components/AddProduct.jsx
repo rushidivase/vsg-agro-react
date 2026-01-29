@@ -34,7 +34,7 @@ function AddProduct() {
             setProduct({ name: '', description: '', price: '', image: '' }); // Reset form
         } catch (error) {
             console.error("Error adding product: ", error);
-            alert("Error adding product.");
+            alert("Error adding product..!");
         }
     };
 
